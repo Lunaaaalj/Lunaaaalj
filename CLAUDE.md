@@ -26,7 +26,7 @@ gh api markdown -f mode=gfm -f text="$(cat README.md)" > preview.html
 ## How the figures work
 
 - `build.py` writes four figures (`header`, `fig1-geostats`, `fig2-lattice`, `fig3-sparsity`) in two variants each, `-light.svg` and `-dark.svg`, from the `THEMES` dict. The README swaps them with `<picture><source media="(prefers-color-scheme: dark)">`, which is the only theme-switching mechanism GitHub honours. Never edit the generated SVGs by hand; change `build.py` and rebuild.
-- The colour tokens in `THEMES` are also hard-coded as hex query parameters in the README's github-readme-stats, streak-stats and Shields.io badge URLs. Changing the palette means updating both places.
+- The colour tokens in `THEMES` are also hard-coded as hex query parameters in the README's streak-stats and Shields.io badge URLs. (The github-readme-stats card was removed in October 2026 because its public deployment returns 503 `DEPLOYMENT_PAUSED`.) Changing the palette means updating both places.
 - SVGs are displayed through `<img>`, so web fonts cannot load. Text uses system font stacks (`SERIF` = Charter-first, `SANS`). Fig. 2's italic species names use `<tspan>` for this reason.
 - Captions, figures and facts live in the README markdown, not inside the SVGs. At phone width an 880 px figure scales down to about 360 px, where text inside the image is unreadable. Keep in-figure text to legends and axis labels of 13 px or more.
 

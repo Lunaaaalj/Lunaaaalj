@@ -5,7 +5,7 @@
 
 Quantitative modelling for operational decisions under uncertainty: spatial risk, resource allocation and stochastic planning. Undergraduate in Data Science and Mathematics at Tecnológico de Monterrey.
 
-**Practice.** Raw data is immutable; every derived table and figure is regenerated from versioned code. Formulations are specified in LaTeX before implementation and, where tractable, validated against an exact solution. Solvers are written in C++; analysis and modelling in Python.
+**Practice.** Raw data is immutable; every derived table and figure is regenerated from versioned code. Formulations are specified in LaTeX before implementation and, where tractable, validated against an exact solution. Solvers are written in C++; analysis and modelling in Python; editor tooling in Lua.
 
 **Current work.** Chance-constrained optimisation and metaheuristics for reforestation planning; hierarchical Bayesian models for spatial count data; dataset distillation for convolutional networks.
 
@@ -25,7 +25,7 @@ Quantitative modelling for operational decisions under uncertainty: spatial risk
 | Implementation | Python | C++ | Python | Python | Python | Python |
 
 **Libraries.** PyMC, statsmodels, scikit-learn, SciPy, pandas, GeoPandas, PySAL, Pyomo with GLPK, TensorFlow and Keras, Dear ImGui.\
-**Tooling.** uv, CMake, Quarto, LaTeX, Jupyter, Streamlit, Weights & Biases, Neovim.
+**Tooling.** uv, CMake, Quarto, LaTeX, Jupyter, Streamlit, Weights & Biases, [Neovim](#neovim).
 
 ---
 
@@ -71,6 +71,18 @@ Quantitative modelling for operational decisions under uncertainty: spatial risk
 **Stack.** Python, Pyomo, Streamlit, LaTeX.\
 **Output.** [Web application](https://diseno-de-un-modelo-de-optimizacion-agrusbtims2qhtgdq75k6s.streamlit.app/) operated by shelter staff.
 
+### Neovim
+
+The environment in which the work above is written is maintained as a public configuration, from which two plugins have been extracted and published.
+
+<img src="https://raw.githubusercontent.com/Lunaaaalj/nvim/main/.github/readme/frames/editing.webp" alt="The Stochastic_RefInit command-line entry point in C++, open in a translucent terminal: a file tree on the left, buffer tabs and a symbol breadcrumb above the code, fold markers in the gutter and a status line below." width="100%">
+
+<sub>**Fig. 4.** The configuration editing `src/main.cpp` of Stochastic_RefInit with clangd: file tree, buffer tabs, symbol breadcrumb and fold column. Screenshot from the [nvim](https://github.com/Lunaaaalj/nvim) repository.</sub>
+
+**[nvim](https://github.com/Lunaaaalj/nvim).** Neovim 0.11 on lazy.nvim, with about 70 plugin specifications and language servers configured through the native `vim.lsp.config` API. Three subsystems are written from scratch: a PDF viewer drawn with the kitty graphics protocol, with SyncTeX in both directions and pages recoloured to the active theme; Claude Code sessions held in ordinary terminal buffers; and shell-integrated terminals that record each command's directory, exit status and output, so that compiler errors can be sent to the quickfix list. Jupyter notebooks open as plain text through jupytext and execute in live kernels through molten.nvim.\
+**[upstream.nvim](https://github.com/Lunaaaalj/upstream.nvim).** A full-screen GitHub interface built on the `gh` CLI, covering issues, pull requests, review requests and CI runs. Every call is asynchronous and bounded by a timeout; responses are cached and served stale-while-revalidate. Read-only at v0.1.\
+**[projectrc.nvim](https://github.com/Lunaaaalj/projectrc.nvim).** Per-project settings edited in a floating window. Values that other tools read are written to those tools' own files (`.clang-format`, `.clangd`), so the shell, CI and the editor agree; settings that execute commands are ignored until the file is trusted through `vim.secure`.
+
 <details>
 <summary><b>Further work</b></summary>
 <br>
@@ -80,6 +92,7 @@ Quantitative modelling for operational decisions under uncertainty: spatial risk
 | [random_walk_simulator](https://github.com/Lunaaaalj/random_walk_simulator) | Vectorised Monte Carlo under geometric Brownian motion; VaR and CVaR |
 | [NeuralNetworksTeamEnvironment](https://github.com/Lunaaaalj/NeuralNetworksTeamEnvironment) | 104-class image classification with distribution-matching dataset distillation |
 | [MSED](https://github.com/Lunaaaalj/MSED) | Regression-derived ODE systems (RK4) for demographic and economic series |
+| [LaTeX_Notes](https://github.com/Lunaaaalj/LaTeX_Notes) | Typeset notes in mathematical methods for physics and multivariate statistics |
 | [snake_game](https://github.com/Lunaaaalj/snake_game), [cvector](https://github.com/Lunaaaalj/cvector) | C with ncurses; generic dynamic array |
 
 </details>
@@ -88,10 +101,6 @@ Quantitative modelling for operational decisions under uncertainty: spatial risk
 
 ### Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Lunaaaalj&show_icons=true&hide_border=true&bg_color=00000000&title_color=D3DAE3&text_color=8B96A5&icon_color=8FB8EC">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lunaaaalj&show_icons=true&hide_border=true&bg_color=00000000&title_color=1B2430&text_color=5B6675&icon_color=1D4E89" alt="GitHub statistics">
-</picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Lunaaaalj&hide_border=true&background=00000000&ring=8FB8EC&fire=F2766B&currStreakNum=D3DAE3&sideNums=D3DAE3&currStreakLabel=8FB8EC&sideLabels=8B96A5&dates=8B96A5&stroke=30363D">
   <img height="165" src="https://streak-stats.demolab.com/?user=Lunaaaalj&hide_border=true&background=00000000&ring=1D4E89&fire=A23B2A&currStreakNum=1B2430&sideNums=1B2430&currStreakLabel=1D4E89&sideLabels=5B6675&dates=5B6675&stroke=C9D1DA" alt="Contribution streak">
