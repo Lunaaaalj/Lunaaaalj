@@ -1,0 +1,67 @@
+{
+ "source": "Stochastic_RefInit reports/final/figuras/clave1.tex",
+ "competition": 78.18,
+ "random": 93.3365,
+ "key": [
+  [
+   "Asa",
+   "Pla",
+   "Ost",
+   "Asa",
+   "Oca",
+   "Asa",
+   "Pla",
+   "Ost",
+   "Asa",
+   "Oro",
+   "Asa",
+   "Ast",
+   "Oro"
+  ],
+  [
+   "Oen",
+   "Asa",
+   "Asc",
+   "Asa",
+   "Pla",
+   "Ost",
+   "Asa",
+   "Yfi",
+   "Asc",
+   "Ale",
+   "Oro",
+   "Asa",
+   "Ast"
+  ],
+  [
+   "Oro",
+   "Oen",
+   "Pla",
+   "Ost",
+   "Asa",
+   "Pla",
+   "Oen",
+   "Oro",
+   "Oca",
+   "Asa",
+   "Ast",
+   "Asc",
+   "Ale"
+  ],
+  [
+   "Yfi",
+   "Ost",
+   "Asa",
+   "Pla",
+   "Ost",
+   "Asa",
+   "Oca",
+   "Asa",
+   "Pla",
+   "Oca",
+   "Ale",
+   "Oro",
+   "Asa"
+  ]
+ ]
+}
